@@ -1,0 +1,8 @@
+{
+  "name": "Kumar Medical",
+  "description": "Kumar Medical is a premium pharmacy in Belaganj, Bihar. Check medicine stock instantly, order via WhatsApp, and access high-quality healthcare and wellness products.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

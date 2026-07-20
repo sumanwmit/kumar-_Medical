@@ -1,0 +1,122 @@
+[
+  {
+    "medicineName": "Paracetamol (Dolo 650)",
+    "brand": "Micro Labs",
+    "mrp": 30.00,
+    "availableQuantity": 150,
+    "expiry": "2027-12",
+    "status": "Available"
+  },
+  {
+    "medicineName": "Amoxicillin (Mox 500)",
+    "brand": "Sun Pharma",
+    "mrp": 105.00,
+    "availableQuantity": 4,
+    "expiry": "2027-08",
+    "status": "Limited Stock"
+  },
+  {
+    "medicineName": "Pantoprazole (Pan 40)",
+    "brand": "Alkem Laboratories",
+    "mrp": 140.00,
+    "availableQuantity": 80,
+    "expiry": "2028-01",
+    "status": "Available"
+  },
+  {
+    "medicineName": "Cetirizine (Alerid)",
+    "brand": "Cipla",
+    "mrp": 18.50,
+    "availableQuantity": 200,
+    "expiry": "2027-04",
+    "status": "Available"
+  },
+  {
+    "medicineName": "Azithromycin (Azithral 500)",
+    "brand": "Alembic Pharma",
+    "mrp": 120.00,
+    "availableQuantity": 0,
+    "expiry": "2026-11",
+    "status": "Out of Stock"
+  },
+  {
+    "medicineName": "Metformin (Glycomet 500)",
+    "brand": "USV Pvt Ltd",
+    "mrp": 55.00,
+    "availableQuantity": 120,
+    "expiry": "2028-05",
+    "status": "Available"
+  },
+  {
+    "medicineName": "Atorvastatin (Lipivas 10)",
+    "brand": "Cipla",
+    "mrp": 85.00,
+    "availableQuantity": 60,
+    "expiry": "2027-10",
+    "status": "Available"
+  },
+  {
+    "medicineName": "Montelukast & Levocetirizine (Montair LC)",
+    "brand": "Cipla",
+    "mrp": 190.00,
+    "availableQuantity": 8,
+    "expiry": "2027-09",
+    "status": "Limited Stock"
+  },
+  {
+    "medicineName": "Multivitamin capsules (Becosules)",
+    "brand": "Pfizer",
+    "mrp": 45.00,
+    "availableQuantity": 300,
+    "expiry": "2028-03",
+    "status": "Available"
+  },
+  {
+    "medicineName": "ORS Hydration Powder (Electral)",
+    "brand": "FDC Ltd",
+    "mrp": 22.00,
+    "availableQuantity": 500,
+    "expiry": "2028-06",
+    "status": "Available"
+  },
+  {
+    "medicineName": "Cough Syrup (Benadryl)",
+    "brand": "Johnson & Johnson",
+    "mrp": 135.00,
+    "availableQuantity": 0,
+    "expiry": "2026-10",
+    "status": "Out of Stock"
+  },
+  {
+    "medicineName": "Ibuprofen & Paracetamol (Combiflam)",
+    "brand": "Sanofi India",
+    "mrp": 42.00,
+    "availableQuantity": 180,
+    "expiry": "2027-07",
+    "status": "Available"
+  },
+  {
+    "medicineName": "Calcium & Vitamin D3 (Shelcal 500)",
+    "brand": "Torrent Pharma",
+    "mrp": 120.00,
+    "availableQuantity": 95,
+    "expiry": "2028-02",
+    "status": "Available"
+  },
+  {
+    "medicineName": "Clopidogrel (Plavix 75)",
+    "brand": "Sanofi",
+    "mrp": 150.00,
+    "availableQuantity": 2,
+    "expiry": "2027-01",
+    "status": "Limited Stock"
+  },
+  {
+    "medicineName": "Telmisartan (Telma 40)",
+    "brand": "Glenmark",
+    "mrp": 98.00,
+    "availableQuantity": 110,
+    "expiry": "2028-04",
+    "status": "Available"
+  }
+]
